@@ -217,3 +217,4 @@
 | Frequency of Elements | gfg | cpp | [link](https://www.geeksforgeeks.org/problems/frequency-of-elements--111353/1) |
 | Most Frequent in Array | gfg | cpp | [link](https://www.geeksforgeeks.org/problems/most-frequent-element-in-an-array/1) |
 | Stone Removal Game | leetcode | cpp | [link](https://leetcode.com/problems/stone-removal-game/?envType=daily-question&envId=2026-12-02) |
+| First Matching Character From Both Ends | leetcode | cpp | [link](https://leetcode.com/problems/first-matching-character-from-both-ends/?envType=daily-question&envId=2026-12-04) |
